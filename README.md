@@ -11,6 +11,12 @@ Outside of tech, I trade, play football, and stay consistent in the gym. I enjoy
 
 ---
 
+## Currently learning
+- Full-stack development (React + Node.js)
+- Professional Git workflows
+
+---
+
 Still learning. Still building.
 
 **Let's connect 🚀**
